@@ -13,7 +13,7 @@ Version:	1.12.61
 Release:	1
 License:	GPLv2+
 Group:		Office
-Url:		https://www.gnome.org/projects/gnumeric/
+Url:		https://gnome.pages.gitlab.gnome.org/gnumeric-web//
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 #This patch is borked, leave it here as reference
 # configure is disabling gda for now
