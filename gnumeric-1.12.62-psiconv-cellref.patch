@@ -1,0 +1,21 @@
+--- a/plugins/psiconv/psiconv-read.c	2026-12-17 22:01:44.330040266 +0100
++++ b/plugins/psiconv/psiconv-read.c	2026-12-17 22:01:44.330071946 +0100
+@@ -242,6 +242,18 @@
+ 	return NULL;
+ }
+ 
++/* Separate absolute flags for row and column. Upstream 1.12.62 calls this
++   helper but does not define it. */
++static GnmCellRef *
++p_cellref_init (GnmCellRef *ref, int row, gboolean row_abs,
++		int col, gboolean col_abs)
++{
++	gnm_cellref_init (ref, NULL, col, row, TRUE);
++	ref->row_relative = !row_abs;
++	ref->col_relative = !col_abs;
++	return ref;
++}
++
+ static GnmExpr const *
+ parse_subexpr (const psiconv_formula psi_formula)
+ {
