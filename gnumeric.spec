@@ -50,11 +50,9 @@ BuildRequires:	pkgconfig(pango)
 BuildRequires:	pkgconfig(pangocairo)
 BuildRequires:	pkgconfig(pxlib)
 BuildRequires:	pkgconfig(pygobject-3.0)
-#gw it places files in the versioned goffice directory
-# But as usual with the G mess, stuff doesn't make sense and
-# goffice's version is 0.9 while its filesystem version is
-# 0.10...
-Requires:	goffice >= 0.9
+# Plugins install into the goffice 0.10 directory.
+# 1.12.63 requires libgoffice >= 0.10.63.
+Requires:	goffice >= 0.10.63
 
 %description
 This is the Gnumeric, the GNOME spreadsheet program. If you are familiar with 
