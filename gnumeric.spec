@@ -9,7 +9,7 @@
 
 Summary:	A full-featured spreadsheet for GNOME
 Name:		gnumeric
-Version:	1.12.62
+Version:	1.12.63
 Release:	1
 License:	GPLv2+
 Group:		Office
@@ -21,9 +21,7 @@ Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{ve
 # (fc) 1.9.3-4mdv fix CVE-2009-0318
 #Patch5:		gnumeric-1.8.2-CVE-2009-0318-rh.patch
 #Patch6:		gnumeric-1.12.40-workaround-itstool-bug.patch
-# https://github.com/GNOME/gnumeric/commit/d0fb2d4454a2865ba4a4a917d04f19b1fb1298d0.patch
-# 1.12.62 calls p_cellref_init from the Psion importer and never defines it.
-Patch0:		gnumeric-1.12.62-psiconv-cellref.patch
+# 1.12.63 defines p_cellref_init. Dropped gnumeric-1.12.62-psiconv-cellref.patch.
 
 BuildRequires:	autoconf
 BuildRequires:	automake
